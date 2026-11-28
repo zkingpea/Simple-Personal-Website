@@ -1,81 +1,212 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Resume</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Example Name</title>
+
+    <style>
+        :root {
+            --bg: #1e1e2f;
+            --text: #f5f5f5;
+            --accent: #7aa2f7;
+            --muted: #a9b1d6;
+            --panel: #26263a;
+            --border: #3b3b55;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0 16px 32px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav button {
+            background: var(--panel);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 8px 16px;
+            cursor: pointer;
+        }
+
+        nav button:hover,
+        nav button.active {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: var(--bg);
+        }
+
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 28px 0 8px;
+        }
+
+        header h2 {
+            margin: 0;
+            font-weight: normal;
+            color: var(--muted);
+        }
+
+        header h1 {
+            color: var(--accent);
+            font-family: Georgia, serif;
+            letter-spacing: 2px;
+        }
+
+        .section-nav {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            list-style: none;
+            padding: 0;
+            margin-bottom: 24px;
+        }
+
+        .section-nav a {
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .section-nav a:hover {
+            color: var(--accent);
+        }
+
+        section {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 8px 24px 16px;
+            margin-bottom: 20px;
+        }
+
+        section h3 {
+            color: var(--accent);
+            font-family: Georgia, serif;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 6px;
+        }
+
+        .entry h4 {
+            margin-bottom: 2px;
+        }
+
+        .meta {
+            color: var(--muted);
+            margin-top: 0;
+        }
+
+        li {
+            margin-bottom: 4px;
+        }
+    </style>
 </head>
-<body style="background-color: #1e1e2f; color: #f5f5f5; font-family: Arial, sans-serif;">
 
-<center>
+<body>
 
-<button style="margin: 3px;" onclick="document.location='Home.html'">Home</button>
+<nav>
+    <button onclick="document.location='Home.html'">Home</button>
+    <button onclick="document.location='Cover.html'">Cover Letter</button>
+    <button class="active" onclick="document.location='Resume.html'">Resume</button>
+    <button onclick="document.location='Hobby.html'">Hobbies</button>
+    <button onclick="document.location='Contact.html'">Contact</button>
+</nav>
 
-<button style="margin: 3px;" onclick="document.location='Cover.html'">Cover Letter</button>
+<main>
 
-<button style="margin: 3px;" onclick="document.location='Resume.html'">Resume</button>
+    <header>
+        <h2>Jaron Rodriguez</h2>
+        <h1>Resume</h1>
 
-<button style="margin: 3px;" onclick="document.location='Hobby.html'">Hobbies</button>
+        <ul class="section-nav">
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+    </header>
 
-<button style="margin: 3px;" onclick="document.location='Contact.html'">Contact</button>
 
-<hr>
+    <section id="education">
+        <h3>Education</h3>
 
-<center>
-    <h2>Jaron Noah Rodriguez</h2>
+        <div class="entry">
+            <h4>Liberty University — Dual Enrollment</h4>
+            <p class="meta">
+                Associate of Science in Information Systems · Expected May 2027
+            </p>
+            <p class="meta">
+                Overall GPA: 4.34
+            </p>
 
-    <h3><i>Resume</i></h3>
-</center>
+            <p><strong>Relevant Coursework:</strong></p>
 
-    <h1 style="color:#7aa2f7; font-family: Georgia, serif; letter-spacing: 2px; margin-bottom: 10px;">
-        MY RESUME
-    </h1>
+            <ul>
+                <li>Application Programming</li>
+                <li>Database Management Systems</li>
+                <li>Business Data Communication Systems</li>
+                <li>Information Sciences & Systems</li>
+                <li>Probability & Statistics</li>
+            </ul>
+        </div>
+    </section>
 
-    <p>Below is a summary of my education, skills, and experience.</p>
 
-<h3>Education</h3>
+    <section id="skills">
+        <h3>Technical Skills</h3>
 
-<p>
-High school student pursuing a dual focus in Computer Science and Piano Performance.
-Expected graduation: 2027
-</p>
+        <ul>
+            <li><strong>Programming:</strong> Java, Python, SQL</li>
+            <li><strong>Systems:</strong> Linux, Bash, Git, GitHub</li>
+            <li><strong>Networking:</strong> Cisco Packet Tracer, Wireshark</li>
+            <li><strong>Web:</strong> HTML</li>
+            <li><strong>Exploring:</strong> C++, Lua</li>
+        </ul>
+    </section>
 
-<h3>Skills</h3>
 
-<ul>
-    <li>Python programming (basic to intermediate projects)</li>
-    <li>Linux systems (Fedora, terminal usage)</li>
-    <li>Piano performance (10 years of study)</li>
-    <li>Problem solving and logical thinking</li>
-</ul>
+    <section id="projects">
+        <h3>Projects</h3>
 
-<h3>Projects</h3>
+        <ul>
+            <li>
+                <strong>2D Role-Playing Game</strong> — Java, Swing
+            </li>
 
-<ul>
-    <li>Simple RPG game (Python)</li>
-    <li>Autoclicker tool (Python)</li>
-    <li>Number guessing game (Python, intermediate logic)</li>
-</ul>
+            <li>
+                <strong>Python Combat Simulation</strong> — Python
+            </li>
 
-<h3>Music Experience</h3>
+            <li>
+                <strong>Autoclicker</strong> — Python
+            </li>
 
-<p>
-I have studied piano for approximately 10 years and continue to develop performance skills with a focus on classical and expressive playing.
-</p>
+            <li>
+                <strong>Personal Portfolio Website</strong> — HTML
+            </li>
+        </ul>
+    </section>
+    
 
-<center>
-
-<button style="margin: 3px;" onclick="document.location='Home.html'">Home</button>
-
-<button style="margin: 3px;" onclick="document.location='Cover.html'">Cover Letter</button>
-
-<button style="margin: 3px;" onclick="document.location='Resume.html'">Resume</button>
-
-<button style="margin: 3px;" onclick="document.location='Hobby.html'">Hobbies</button>
-
-<button style="margin: 3px;" onclick="document.location='Contact.html'">Contact</button>
-
-<hr>
-
-</center>
+</main>
 
 </body>
 </html>
