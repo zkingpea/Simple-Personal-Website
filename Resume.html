@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume | Jaron Rodriguez</title>
+    <title>Resume | </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+
+    
 
     <style>
         :root {
@@ -33,22 +39,6 @@
             gap: 6px;
             padding: 16px 0;
             border-bottom: 1px solid var(--border);
-        }
-
-        nav button {
-            background: var(--panel);
-            color: var(--text);
-            border: 1px solid var(--border);
-            border-radius: 6px;
-            padding: 8px 16px;
-            cursor: pointer;
-        }
-
-        nav button:hover,
-        nav button.active {
-            background: var(--accent);
-            border-color: var(--accent);
-            color: var(--bg);
         }
 
         main {
@@ -87,10 +77,6 @@
             text-decoration: none;
         }
 
-        .section-nav a:hover {
-            color: var(--accent);
-        }
-
         section {
             background: var(--panel);
             border: 1px solid var(--border);
@@ -121,12 +107,14 @@
     </style>
 </head>
 
-<body>
+<body bgcolor="#1e1e2f" text="#f5f5f5" link="#7aa2f7" vlink="#a9b1d6" alink="#ffffff"> 
+<font face="JetBrains Mono, monospace">
+<center>
 
 <nav>
     <button onclick="document.location='Home.html'">Home</button>
     <button onclick="document.location='Cover.html'">Cover Letter</button>
-    <button class="active" onclick="document.location='Resume.html'">Resume</button>
+    <button disabled>Resume</button>
     <button onclick="document.location='Hobby.html'">Hobbies</button>
     <button onclick="document.location='Contact.html'">Contact</button>
 </nav>
@@ -134,7 +122,7 @@
 <main>
 
     <header>
-        <h2>Jaron Rodriguez</h2>
+        <h2>_</h2>
         <h1>Resume</h1>
 
         <ul class="section-nav">
@@ -200,13 +188,24 @@
             </li>
 
             <li>
-                <strong>Personal Portfolio Website</strong> — HTML
+                <strong>Personal Portfolio Website</strong> — HTML, CSS
             </li>
         </ul>
     </section>
-    
+
 
 </main>
+
+<nav>
+    <button onclick="document.location='Home.html'">Home</button>
+    <button onclick="document.location='Cover.html'">Cover Letter</button>
+    <button disabled>Resume</button>
+    <button onclick="document.location='Hobby.html'">Hobbies</button>
+    <button onclick="document.location='Contact.html'">Contact</button>
+</nav>
+
+</font>
+</center>
 
 </body>
 </html>
